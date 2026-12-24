@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rodrigo Peralta · Desarrollador Web & Full Stack</title>
+  <meta name="description" content="Portafolio de Rodrigo Peralta, desarrollador web y full stack de San Rafael, Mendoza. Sitios web, tiendas online, sistemas a medida y diseño de interfaces." />
+  <meta name="author" content="Rodrigo Peralta" />
+  <meta name="theme-color" content="#050914" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Rodrigo Peralta · Desarrollador Web & Full Stack" />
+  <meta property="og:description" content="Sitios web, tiendas online y sistemas a medida que hacen crecer tu negocio." />
+  <meta property="og:image" content="assets/img/rodrigo-peralta.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232f7bff'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='30' font-weight='800' fill='%23fff' text-anchor='middle'%3ERP%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip" href="#inicio">Saltar al contenido</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="Rodrigo Peralta, inicio">
+        <span class="brand__mark">RP</span>
+        <span class="brand__text">
+          <strong>Rodrigo Peralta</strong>
+          <small>Desarrollador Web</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav__link is-active">Inicio</a>
+        <a href="#sobre-mi" class="nav__link">Sobre mí</a>
+        <a href="#servicios" class="nav__link">Servicios</a>
+        <a href="#proyectos" class="nav__link">Proyectos</a>
+        <a href="#proceso" class="nav__link">Proceso</a>
+        <a href="#contacto" class="nav__link">Contacto</a>
+      </nav>
+
+      <a href="#contacto" class="btn btn--primary btn--sm header__cta">Hablemos</a>
+
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="orb orb--1"></div>
+        <div class="orb orb--2"></div>
+        <div class="grid-lines"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="badge reveal"><i class="dot"></i> Disponible para nuevos proyectos</span>
+          <h1 class="hero__title reveal">
+            <span class="hero__hi">Hola, soy <strong>Rodrigo Peralta</strong></span>
+            <span class="hero__role">Desarrollador Web<br /><em>&amp; Full Stack</em></span>
+          </h1>
+          <p class="hero__text reveal">
+            Diseño y desarrollo sitios web, tiendas online y sistemas a medida para negocios que quieren crecer en digital.
+            Desde San Rafael, Mendoza, para toda Argentina y el mundo.
+          </p>
+          <div class="hero__actions reveal">
+            <a href="#proyectos" class="btn btn--primary">
+              Ver proyectos
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="https://wa.me/5492604660876?text=Hola%20Rodrigo!%20Vi%20tu%20portafolio%20y%20quiero%20consultarte%20por%20un%20proyecto." target="_blank" rel="noopener" class="btn btn--ghost">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.24 8.24 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+              Hablemos
+            </a>
+          </div>
+
+          <ul class="hero__facts reveal">
+            <li><strong>+5</strong><span>años de experiencia</span></li>
+            <li><strong>+10</strong><span>proyectos publicados</span></li>
+            <li><strong>24 h</strong><span>tiempo de respuesta</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="photo-card">
+            <div class="photo-card__glow" aria-hidden="true"></div>
+            <div class="photo-card__frame">
+              <img src="assets/img/rodrigo-peralta.jpg" alt="Rodrigo Peralta mirando la ciudad desde un balcón" width="864" height="1184" fetchpriority="high" />
+              <div class="photo-card__shade" aria-hidden="true"></div>
+            </div>
+            <div class="float-chip float-chip--top">
+              <span class="float-chip__icon">⚡</span>
+              <div><strong>Full Stack</strong><small>Diseño + Desarrollo</small></div>
+            </div>
+            <div class="float-chip float-chip--bottom">
+              <span class="float-chip__pin">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </span>
+              <div><strong>San Rafael</strong><small>Mendoza, Argentina</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TECH MARQUEE ============ -->
+    <section class="marquee-wrap" aria-label="Tecnologías que uso">
+      <div class="container marquee-wrap__label reveal">
+        <span>HTML5</span><i></i><span>CSS3</span><i></i><span>JavaScript</span><i></i>
+        <span>WordPress</span><i></i><span>React</span><i></i><span>Next.js</span><i></i>
+        <span>Node.js</span><i></i><span>NestJS</span><i></i><span>TypeScript</span><i></i>
+        <span>Diseño UI</span>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE MI ============ -->
+    <section class="section" id="sobre-mi">
+      <div class="container about">
+        <div class="about__text">
+          <p class="kicker reveal">SOBRE MÍ</p>
+          <h2 class="section__title reveal">Construyo soluciones digitales que hacen crecer tu negocio</h2>
+          <p class="lead reveal">
+            Soy Rodrigo Peralta, emprendedor y desarrollador web de San Rafael, Mendoza. Hace más de cinco años que trabajo en el mundo digital:
+            primero vendiendo productos online y hoy diseñando y programando sitios web, tiendas y sistemas a medida.
+          </p>
+          <p class="reveal">
+            Me encargo de todo el proceso: diseño, desarrollo, publicación y soporte. Trabajo con WordPress, React, Next.js y Node.js
+            para que tu negocio tenga una presencia online rápida, moderna y pensada para convertir visitas en clientes.
+          </p>
+
+          <ul class="checks reveal">
+            <li>+5 años de experiencia</li>
+            <li>+10 proyectos publicados</li>
+            <li>Atención personalizada</li>
+            <li>Disponible para freelance</li>
+          </ul>
+
+          <div class="about__actions reveal">
+            <a href="#proyectos" class="btn btn--primary">Ver mis proyectos</a>
+            <a href="#contacto" class="btn btn--ghost">Contactame</a>
+          </div>
+        </div>
+
+        <aside class="info-card reveal">
+          <div class="info-card__head">
+            <img src="assets/img/rodrigo-peralta-2.jpg" alt="Foto de perfil de Rodrigo Peralta" width="72" height="72" loading="lazy" />
+            <div>
+              <strong>Rodrigo Peralta</strong>
+              <span>Desarrollador Web &amp; Full Stack</span>
+            </div>
+          </div>
+          <ul class="info-list">
+            <li>
+              <span class="info-list__ico">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </span>
+              <div><small>Ubicación</small><a href="https://maps.google.com/?q=San+Rafael+Mendoza+Argentina" target="_blank" rel="noopener">San Rafael, Mendoza, Argentina</a></div>
+            </li>
+            <li>
+              <span class="info-list__ico">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </span>
+              <div><small>Email</small><a href="mailto:rodri.peralta19@gmail.com">rodri.peralta19@gmail.com</a></div>
+            </li>
+            <li>
+              <span class="info-list__ico">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+              </span>
+              <div><small>Teléfono / WhatsApp</small><a href="https://wa.me/5492604660876" target="_blank" rel="noopener">+54 9 2604 660876</a></div>
+            </li>
+            <li>
+              <span class="info-list__ico">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z"/></svg>
+              </span>
+              <div><small>Idiomas</small><span>Español nativo · Inglés intermedio</span></div>
+            </li>
+          </ul>
+          <a href="https://wa.me/5492604660876?text=Hola%20Rodrigo!%20Vi%20tu%20portafolio%20y%20quiero%20consultarte%20por%20un%20proyecto." target="_blank" rel="noopener" class="btn btn--primary btn--full">Escribime por WhatsApp</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ SERVICIOS ============ -->
+    <section class="section section--alt" id="servicios">
+      <div class="container">
+        <div class="section__head">
+          <p class="kicker reveal">SERVICIOS</p>
+          <h2 class="section__title reveal">¿Qué puedo hacer por vos?</h2>
+          <p class="section__sub reveal">Soluciones completas, desde la idea hasta la publicación y el soporte.</p>
+        </div>
+
+        <div class="services">
+          <article class="service reveal">
+            <span class="service__ico">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+            </span>
+            <h3>Desarrollo Web</h3>
+            <p>Sitios institucionales, landings y páginas de negocio rápidas, autogestionables y adaptadas a todos los dispositivos.</p>
+            <ul class="tags"><li>WordPress</li><li>HTML/CSS</li><li>JavaScript</li></ul>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__ico">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h2.5l2.2 12.2a2 2 0 0 0 2 1.8h8.6a2 2 0 0 0 2-1.6L21 7H5.2"/></svg>
+            </span>
+            <h3>Tiendas Online</h3>
+            <p>E-commerce con catálogo, carrito, pedidos por WhatsApp y gestión de entregas para vender todos los días.</p>
+            <ul class="tags"><li>E-commerce</li><li>Alma Orders</li><li>Pagos online</li></ul>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__ico">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg>
+            </span>
+            <h3>Sistemas a Medida</h3>
+            <p>Aplicaciones, paneles de gestión y APIs pensadas para ordenar la operación diaria de tu negocio.</p>
+            <ul class="tags"><li>React</li><li>Next.js</li><li>Node.js</li></ul>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__ico">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/><path d="M9.5 7.5 8 9l1.5 1.5M14.5 7.5 16 9l-1.5 1.5"/></svg>
+            </span>
+            <h3>Diseño de Interfaces</h3>
+            <p>Diseño UI/UX moderno para apps móviles y sitios web: claro, atractivo y enfocado en la experiencia del usuario.</p>
+            <ul class="tags"><li>UI/UX</li><li>Mobile apps</li><li>Prototipos</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS ============ -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <div class="section__head">
+          <p class="kicker reveal">PORTAFOLIO</p>
+          <h2 class="section__title reveal">Proyectos destacados</h2>
+          <p class="section__sub reveal">Sitios web reales publicados y conceptos de diseño de interfaces.</p>
+        </div>
+
+        <div class="filters reveal" role="tablist" aria-label="Filtrar proyectos">
+          <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">Todos</button>
+          <button class="filter" data-filter="web" role="tab" aria-selected="false">Sitios web</button>
+          <button class="filter" data-filter="ui" role="tab" aria-selected="false">Diseño UI</button>
+        </div>
+
+        <div class="projects" id="projects-grid">
+          <!-- Sitios web -->
+          <article class="project reveal" data-cat="web">
+            <button class="project__media" type="button" data-lightbox="assets/img/site-almaorders.jpg" data-caption="Alma Orders · Plataforma de pedidos online">
+              <img src="assets/img/site-almaorders.jpg" alt="Captura del sitio de Alma Orders" width="1280" height="720" loading="lazy" />
+              <span class="project__tag project__tag--live">Sitio en vivo</span>
+              <span class="project__zoom" aria-hidden="true">+</span>
+            </button>
+            <div class="project__body">
+              <div class="project__top">
+                <h3>Alma Orders</h3>
+                <a href="https://almaorders.com.ar" target="_blank" rel="noopener" aria-label="Visitar Alma Orders">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+              </div>
+              <p>Plataforma de pedidos online y delivery para comercios: tienda, carrito, seguimiento de pedidos y panel de gestión.</p>
+              <ul class="tags"><li>Next.js</li><li>NestJS</li><li>TypeScript</li></ul>
+            </div>
+          </article>
+
+          <article class="project reveal" data-cat="web">
+            <button class="project__media" type="button" data-lightbox="assets/img/site-pastasmendez.jpg" data-caption="Pastas Méndez · Sitio web oficial">
+              <img src="assets/img/site-pastasmendez.jpg" alt="Captura del sitio de Pastas Méndez" width="1280" height="720" loading="lazy" />
+              <span class="project__tag project__tag--live">Sitio en vivo</span>
+              <span class="project__zoom" aria-hidden="true">+</span>
+            </button>
+            <div class="project__body">
+              <div class="project__top">
+                <h3>Pastas Méndez</h3>
+                <a href="https://pastasmendez.com.ar" target="_blank" rel="noopener" aria-label="Visitar Pastas Méndez">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+              </div>
+              <p>Sitio oficial de la fábrica de pastas artesanal de San Rafael: historia, especialidades y pedidos online.</p>
+              <ul class="tags"><li>WordPress</li><li>Diseño web</li><li>E-commerce</li></ul>
+            </div>
+          </article>
+
+          <article class="project reveal" data-cat="web">
+            <button class="project__media" type="button" data-lightbox="assets/img/site-autosalquil.jpg" data-caption="Autosalquil · Alquiler de autos">
+              <img src="assets/img/site-autosalquil.jpg" alt="Captura del sitio de Autosalquil" width="1280" height="720" loading="lazy" />
+              <span class="project__tag project__tag--live">Sitio en vivo</span>
+              <span class="project__zoom" aria-hidden="true">+</span>
+            </button>
+            <div class="project__body">
+              <div class="project__top">
+                <h3>Autosalquil</h3>
+                <a href="https://autosalquil.ar" target="_blank" rel="noopener" aria-label="Visitar Autosalquil">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+              </div>
+              <p>Sitio de alquiler de autos en San Rafael y Mendoza: flota, requisitos, beneficios y reservas por WhatsApp.</p>
+              <ul class="tags"><li>WordPress</li><li>UX/UI</li><li>Conversión</li></ul>
+            </div>
+          </article>
+
+          <article class="project reveal" data-cat="web">
+            <button class="project__media" type="button" data-lightbox="assets/img/site-allfest.jpg" data-caption="All Fest · Fiestas y reuniones">
+              <img src="assets/img/site-allfest.jpg" alt="Captura del sitio de All Fest" width="1280" height="720" loading="lazy" />
+              <span class="project__tag project__tag--live">Sitio en vivo</span>
+              <span class="project__zoom" aria-hidden="true">+</span>
+            </button>
+            <div class="project__body">
+              <div class="project__top">
+                <h3>All Fest</h3>
+                <a href="https://allfest.com.ar" target="_blank" rel="noopener" aria-label="Visitar All Fest">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+              </div>
+              <p>Web para fiestas y reuniones: combos, panificación artesanal, catálogo y pedidos online desde el sitio.</p>
+              <ul class="tags"><li>WordPress</li><li>E-commerce</li><li>Alma Orders</li></ul>
+            </div>
+          </article>
+
+          <article class="project reveal" data-cat="web">
+            <button class="project__media" type="button" data-lightbox="assets/img/site-mipastelerita.jpg" data-caption="Mi Pastelerita · Bakery & Coffee">
+              <img src="assets/img/site-mipastelerita.jpg" alt="Captura del sitio de Mi Pastelerita" width="1280" height="720" loading="lazy" />
+              <span class="project__tag project__tag--live">Sitio en vivo</span>
+              <span class="project__zoom" aria-hidden="true">+</span>
+            </button>
+            <div class="project__body">
+              <div class="project__top">
+                <h3>Mi Pastelerita</h3>
+                <a href="https://mipastelerita.com.ar" target="_blank" rel="noopener" aria-label="Visitar Mi Pastelerita">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+              </div>
+              <p>Bakery &amp; Coffee: catálogo de productos, reseñas de clientes, ubicación y pedidos online.</p>
+              <ul class="tags"><li>WordPress</li><li>Diseño web</li><li>Alma Orders</li></ul>
+            </div>
+          </article>
+
+          <article class="project reveal" data-cat="web">
+            <button class="project__media" type="button" data-lightbox="assets/img/site-rapiweb.jpg" data-caption="Agencia RapiWeb · Desarrollo web">
+              <img src="assets/img/site-rapiweb.jpg" alt="Captura del sitio de Agencia RapiWeb" width="1280" height="720" loading="lazy" />
+              <span class="project__tag project__tag--live">Sitio en vivo</span>
+              <span class="project__zoom" aria-hidden="true">+</span>
+            </button>
+            <div class="project__body">
+              <div class="project__top">
+                <h3>Agencia RapiWeb</h3>
+                <a href="https://rapiwebagencia.com.ar" target="_blank" rel="noopener" aria-label="Visitar Agencia RapiWeb">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+              </div>
+              <p>Sitio de agencia de desarrollo web: servicios, portfolio de proyectos y captación de clientes.</p>
+              <ul class="tags"><li>WordPress</li><li>Landing</li><li>Branding</li></ul>
+            </div>
+          </article>
+
+          <!-- Diseño UI -->
+          <article class="project reveal" data-cat="ui">
+            <button class="project__media project__media--ui" type="button" data-lightbox="assets/img/ui-coffee.jpg" data-caption="Coffee App · Concepto de app móvil">
+              <img src="assets/img/ui-coffee.jpg" alt="Diseño de interfaz de una app de cafetería" width="1280" height="843" loading="lazy" />
+              <span class="project__tag project__tag--ui">Diseño UI</span>
+              <span class="project__zoom" aria-hidden="true">+</span>
+            </button>
+            <div class="project__body">
+              <div class="project__top">
+                <h3>Coffee App</h3>
+              </div>
+              <p>Concepto de app móvil para cafetería: inicio, detalle de producto, personalización, carrito y checkout.</p>
+              <ul class="tags"><li>UI/UX</li><li>Mobile app</li><li>E-commerce</li></ul>
+            </div>
+          </article>
+
+          <article class="project reveal" data-cat="ui">
+            <button class="project__media project__media--ui" type="button" data-lightbox="assets/img/ui-travel.jpg" data-caption="Omorko · Concepto de app de viajes">
+              <img src="assets/img/ui-travel.jpg" alt="Diseño de interfaz de la app de viajes Omorko" width="1166" height="875" loading="lazy" />
+              <span class="project__tag project__tag--ui">Diseño UI</span>
+              <span class="project__zoom" aria-hidden="true">+</span>
+            </button>
+            <div class="project__body">
+              <div class="project__top">
+                <h3>Omorko Travel</h3>
+              </div>
+              <p>Concepto de app de viajes: explorar destinos, itinerarios, categorías y recomendaciones personalizadas.</p>
+              <ul class="tags"><li>UI/UX</li><li>Mobile app</li><li>Turismo</li></ul>
+            </div>
+          </article>
+
+          <article class="project reveal" data-cat="ui">
+            <button class="project__media project__media--ui" type="button" data-lightbox="assets/img/ui-fashion.jpg" data-caption="Fashion Store · Concepto de tienda de ropa">
+              <img src="assets/img/ui-fashion.jpg" alt="Diseño de interfaz de una tienda de ropa online" width="1280" height="853" loading="lazy" />
+              <span class="project__tag project__tag--ui">Diseño UI</span>
+              <span class="project__zoom" aria-hidden="true">+</span>
+            </button>
+            <div class="project__body">
+              <div class="project__top">
+                <h3>Fashion Store</h3>
+              </div>
+              <p>Concepto de e-commerce de ropa: portada, categorías, producto, carrito y método de pago.</p>
+              <ul class="tags"><li>UI/UX</li><li>E-commerce</li><li>Retail</li></ul>
+            </div>
+          </article>
+
+          <article class="project reveal" data-cat="ui">
+            <button class="project__media project__media--ui" type="button" data-lightbox="assets/img/ui-sneakers.jpg" data-caption="Sneakers Store · Concepto de tienda de zapatillas">
+              <img src="assets/img/ui-sneakers.jpg" alt="Diseño de interfaz de una tienda de zapatillas online" width="1280" height="1258" loading="lazy" />
+              <span class="project__tag project__tag--ui">Diseño UI</span>
+              <span class="project__zoom" aria-hidden="true">+</span>
+            </button>
+            <div class="project__body">
+              <div class="project__top">
+                <h3>Sneakers Store</h3>
+              </div>
+              <p>Concepto de tienda de zapatillas: catálogo con filtros, ficha de producto, carrito, checkout y perfil.</p>
+              <ul class="tags"><li>UI/UX</li><li>E-commerce</li><li>Mobile</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCIA ============ -->
+    <section class="section section--alt" id="experiencia">
+      <div class="container">
+        <div class="section__head">
+          <p class="kicker reveal">TRAYECTORIA</p>
+          <h2 class="section__title reveal">Experiencia y formación</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline__item reveal">
+            <span class="timeline__dot"></span>
+            <span class="timeline__date">2024 — Hoy</span>
+            <h3>Fundador y desarrollador</h3>
+            <p class="timeline__place">Alma Orders</p>
+            <p>Plataforma de pedidos online y delivery para comercios. Desarrollo de producto, frontend, backend y sistema de gestión.</p>
+          </article>
+
+          <article class="timeline__item reveal">
+            <span class="timeline__dot"></span>
+            <span class="timeline__date">2023 — Hoy</span>
+            <h3>Desarrollador web</h3>
+            <p class="timeline__place">Agencia Rapiweb</p>
+            <p>Sitios web a medida y soluciones digitales para clientes de distintos rubros de San Rafael y Mendoza.</p>
+          </article>
+
+          <article class="timeline__item reveal">
+            <span class="timeline__dot"></span>
+            <span class="timeline__date">2020 — Hoy</span>
+            <h3>Desarrollador independiente</h3>
+            <p class="timeline__place">Proyectos propios y de clientes</p>
+            <p>Sistemas a medida, páginas web y tiendas online para negocios locales y nacionales.</p>
+          </article>
+
+          <article class="timeline__item reveal">
+            <span class="timeline__dot"></span>
+            <span class="timeline__date">2019</span>
+            <h3>Seguridad e Higiene Laboral</h3>
+            <p class="timeline__place">Universidad Empresarial Siglo XXI</p>
+            <p>Formación terciaria completa. Base en procesos, normativa y organización del trabajo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESO ============ -->
+    <section class="section" id="proceso">
+      <div class="container">
+        <div class="section__head">
+          <p class="kicker reveal">CÓMO TRABAJO</p>
+          <h2 class="section__title reveal">De la idea al sitio publicado</h2>
+          <p class="section__sub reveal">Un proceso simple, con comunicación directa y plazos claros.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Hablemos</h3>
+            <p>Me contás tu idea, tu negocio y qué necesitás. Te hago las preguntas justas para entender el proyecto.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3>Propuesta y diseño</h3>
+            <p>Definimos alcance, tiempos y presupuesto. Diseño la estructura y la estética del sitio.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3>Desarrollo</h3>
+            <p>Programo el sitio con código limpio, lo hago rápido, adaptable a celulares y listo para posicionar.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <h3>Publicación y soporte</h3>
+            <p>Publico el sitio con dominio y hosting, te capacito para usarlo y te acompaño después.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="contact" id="contacto">
+      <div class="contact__bg" aria-hidden="true">
+        <div class="orb orb--1"></div>
+        <div class="orb orb--2"></div>
+      </div>
+      <div class="container contact__inner">
+        <p class="kicker reveal">CONTACTO</p>
+        <h2 class="contact__title reveal">¿Trabajamos juntos?</h2>
+        <p class="contact__sub reveal">Contame qué necesitás y te respondo en menos de 24 horas.</p>
+
+        <div class="contact__actions reveal">
+          <a href="https://wa.me/5492604660876?text=Hola%20Rodrigo!%20Vi%20tu%20portafolio%20y%20quiero%20consultarte%20por%20un%20proyecto." target="_blank" rel="noopener" class="btn btn--primary btn--lg">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.24 8.24 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
+            Escribime por WhatsApp
+          </a>
+          <a href="mailto:rodri.peralta19@gmail.com?subject=Proyecto%20web" class="btn btn--ghost btn--lg">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            rodri.peralta19@gmail.com
+          </a>
+        </div>
+
+        <div class="contact__cards reveal">
+          <div class="contact__card">
+            <small>Ubicación</small>
+            <strong>San Rafael, Mendoza</strong>
+            <span>Argentina · Trabajo remoto</span>
+          </div>
+          <div class="contact__card">
+            <small>WhatsApp</small>
+            <strong>+54 9 2604 660876</strong>
+            <span>Llamadas y mensajes</span>
+          </div>
+          <div class="contact__card">
+            <small>Disponibilidad</small>
+            <strong>Freelance y proyectos</strong>
+            <span>Respuesta en menos de 24 h</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#inicio" class="brand">
+          <span class="brand__mark">RP</span>
+          <span class="brand__text">
+            <strong>Rodrigo Peralta</strong>
+            <small>Desarrollador Web &amp; Full Stack</small>
+          </span>
+        </a>
+        <p>Sitios web, tiendas online y sistemas a medida. San Rafael, Mendoza.</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+
+      <div class="footer__social">
+        <a href="https://github.com/rodriperalta19-gif" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+        </a>
+        <a href="https://www.workana.com/freelancer/5ff8cf596d5f56a925b388f4823f68a6" target="_blank" rel="noopener" aria-label="Workana">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"/></svg>
+        </a>
+        <a href="mailto:rodri.peralta19@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </a>
+        <a href="https://wa.me/5492604660876" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.24 8.24 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23Z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> Rodrigo Peralta. Todos los derechos reservados.</p>
+      <p>Diseñado y desarrollado por Rodrigo Peralta.</p>
+    </div>
+  </footer>
+
+  <a href="#inicio" class="to-top" id="toTop" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Vista ampliada del proyecto">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Cerrar">×</button>
+    <figure>
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
